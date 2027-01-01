@@ -1,60 +1,45 @@
-# Cheng Zeng
+![Cheng Zeng — AI Infrastructure and Systems](assets/banner.svg)
 
-**Software Engineering Undergraduate | C++ Development | Computer Systems | AI Computing**
+**曾诚 · Cheng Zeng**  
 
-## About Me
+Software Engineering undergraduate at South China University of Technology  
+**AI systems · Performance engineering · Open source**
 
-I'm a Software Engineering undergraduate at South China University of Technology.
+I study how hardware and software choices affect throughput and latency, from CPU kernels to LLM serving on Ascend NPUs.
 
-I'm interested in understanding how computer systems work and how software is designed, implemented, and optimized.
+## Selected work
 
-My current goal is to build a solid foundation in computer science, strengthen my C++ engineering skills, and gradually develop the ability to solve real-world software engineering problems.
+### [LLM serving on Ascend](https://github.com/52Xayah/vllm-ascend-serving-lab)
 
-## Computer Science Foundations
+I built deployment scripts and compared standard decoding with DSpark for Qwen3-4B on one Ascend 910. Across 16 runs at concurrency limits of 1, 4, 8 and 16, DSpark increased output throughput by **77.7–90.3%** but also increased p95 time to first token.
 
-My academic learning and self-study cover the following areas:
+![Output throughput by concurrency limit](assets/throughput.svg)
 
-| Area | Topics |
-|---|---|
-| Programming Languages | C, C++, Python, Object-Oriented Programming |
-| Data Structures & Algorithms | Linear Data Structures, Trees, Sorting, Searching, Algorithm Analysis |
-| Operating Systems | Processes, Threads, Memory Management, Concurrency |
-| Computer Networks | TCP/IP, Socket Programming, Network Communication |
-| Database Systems | Relational Databases, SQL, Database Fundamentals |
-| Mathematics | Calculus, Linear Algebra, Probability and Statistics |
-| Software Engineering | Software Development Process, Design and Project Management |
+At concurrency 8, throughput rose from **172 to 328 tokens/s** while p95 time to first token rose from **192 to 216 ms**.
 
-## Technical Skills
+[Experiment & reproduction steps](https://github.com/52Xayah/vllm-ascend-serving-lab/blob/main/docs/experiments/2026-11-23-dspark-a3/README.md) · [Per-run data](https://github.com/52Xayah/vllm-ascend-serving-lab/blob/main/docs/experiments/2026-11-23-dspark-a3/trials-rounded.csv)
 
-- **C++:** Familiar with STL, object-oriented programming, and fundamental C++ concepts. Currently strengthening data structures, algorithms, and practical development skills.
-- **Python:** Comfortable with basic Python programming and common scientific computing workflows.
-- **Linux:** Familiar with command-line operations, process management, compilation, debugging, and basic Linux development.
-- **Development Tools:** Git, GitHub, CMake, GCC, GDB.
-- **Deep Learning:** Familiar with PyTorch fundamentals and basic image classification workflows.
-- **AI Computing:** Exploring Triton-Ascend and operator development on Ascend NPU.
+### [Apache SkyWalking · #14622](https://github.com/apache/skywalking/pull/14622) · Merged
 
-## Learning Focus
+I fixed a LogQL compatibility issue that prevented queries from using log tags such as `http.status_code`. The API now exposes `http_status_code` and maps it back to the original key for queries. I handled label collisions and added regression tests.
 
-Currently focusing on three directions:
+[Original issue](https://github.com/apache/skywalking/issues/14585) · [Code and tests](https://github.com/apache/skywalking/pull/14622/files)
 
-**1. C++ & Systems Programming**
+## Open source
 
-Deepening my understanding of modern C++, data structures and algorithms, memory management, concurrency, and Linux system programming.
+<!-- prs:start -->
+**[1 merged](https://github.com/pulls?q=author%3A52Xayah+is%3Apr+is%3Apublic+-user%3A52Xayah+is%3Amerged)** · [31 open, excluding drafts](https://github.com/pulls?q=author%3A52Xayah+is%3Apr+is%3Apublic+-user%3A52Xayah+is%3Aopen+-is%3Adraft)
 
-**2. Computer Systems & Software Engineering**
+Public pull requests outside my own repositories. Recently updated merges:
 
-Building a systematic understanding of operating systems, computer networks, databases, and the principles behind reliable and efficient software systems.
+- [apache/skywalking #14622](https://github.com/apache/skywalking/pull/14622)
+<!-- prs:end -->
 
-**3. AI & High-Performance Computing**
+## More projects
 
-Learning machine learning and deep learning fundamentals, while exploring model implementation, operator optimization, and heterogeneous computing.
-
-## Goals
-
-- **Short-term:** Strengthen my C++ programming and computer science fundamentals, and prepare for a C++ software engineering internship.
-- **Medium-term:** Develop the ability to independently design, implement, debug, and optimize software systems.
-- **Long-term:** Grow into a software engineer with strong systems knowledge, solid engineering skills, and the ability to understand and solve complex technical problems.
-
----
-
-*Learn the fundamentals. Build real understanding. Keep improving.*
+| Project | What I explored |
+| --- | --- |
+| [Triton-Ascend kernels](https://github.com/52Xayah/triton-ascend-kernels) | Tiling, numerical stability and autotuning for vector addition, softmax and matrix multiplication on Ascend A2 |
+| [CPU matrix multiplication](https://github.com/52Xayah/CPU-Matrix-Multiplication-Optimization) | Cache blocking, packing and an AVX 4×16 microkernel with OpenMP |
+| [Parallel radix sort](https://github.com/52Xayah/parallel-radix-sort-optimization) | How thread affinity, NUMA placement and bucket buffering affect sorting performance |
+| [Research Agent](https://github.com/52Xayah/research-agent) | Resumable tool execution with SQLite checkpoints and page-level citations for PDF reports |

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232">
+<title>Cheng Zeng — AI Infrastructure and High Performance Computing</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#081429"/><stop offset="1" stop-color="#103453"/></linearGradient>
+<linearGradient id="die" x2="1" y2="1"><stop stop-color="#48dfdc"/><stop offset="1" stop-color="#4269ee"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8bd7ff" opacity=".22"/></pattern>
+<pattern id="cores" width="22" height="22" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="18" height="18" rx="2" fill="#b8fffa" opacity=".6"/></pattern>
+<g id="layer" transform="matrix(.87 .45 -.87 .45 0 0)">
+<rect x="-76" y="-76" width="152" height="152" rx="10" fill="#103666" stroke="#60cbff" stroke-width="2"/>
+<rect x="-65" y="-65" width="130" height="130" rx="5" fill="url(#die)"/>
+<rect x="-54" y="-54" width="108" height="108" fill="url(#cores)"/>
+</g>
+</defs>
+<rect width="1000" height="232" rx="16" fill="url(#bg)"/>
+<rect width="1000" height="232" rx="16" fill="url(#grid)"/>
+<g stroke="#54c5ff" opacity=".5" fill="none" stroke-width="1.6">
+<path d="M540 0l130 68h80M575 0l104 54h82M620 0l76 40h72M595 232l151-80M630 232l125-66M865 80l150-78M870 94l130-68M832 148l168 84M875 150l125 62"/>
+</g>
+<use href="#layer" x="793" y="151" opacity=".5"/>
+<use href="#layer" x="793" y="115" opacity=".75"/>
+<use href="#layer" x="793" y="79"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="53" font-size="16" letter-spacing="3" fill="#66ece3" font-weight="bold">AI INFRASTRUCTURE  /  SYSTEMS</text>
+<text x="44" y="124" font-size="64" font-weight="bold" fill="#f8fbff">Cheng Zeng</text>
+<text x="48" y="172" font-size="24" fill="#c4e1ff">LLM Serving · Kernels · Parallel Computing</text>
+<path stroke="#5be5de" stroke-width="4" d="M49 199h52"/>
+</g></svg>
